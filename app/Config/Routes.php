@@ -5,7 +5,9 @@ use CodeIgniter\Router\RouteCollection;
 /**
  * @var RouteCollection $routes
  */
-$routes->get('/', 'Home::index');
+$routes->get('/', 'Dashboard::index');
+$routes->get('/dashboard', 'Dashboard::index');
+
 
 //barang crud (base controller)
 $routes->get('/barang', 'Barang::index'); //menampilkan daftar barang
@@ -39,3 +41,7 @@ $routes->get('/transaksi/hapus/(:num)', 'Transaksi::hapus/$1');
 $routes->get('detail-transaksi/(:num)', 'DetailTransaksi::index/$1');
 $routes->post('detail-transaksi/store', 'DetailTransaksi::store');
 $routes->get('detail-transaksi/delete/(:num)', 'DetailTransaksi::delete/$1');
+
+// Global search
+$routes->get('/search', 'Search::index');
+
