@@ -4,43 +4,21 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>ci4</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  </head>
+    </head>
   <body>
 
-    <div class="container mt-4">
-        <!-- navbar -->
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">Home</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                
+    <?= $this->extend('layout/template') ?>
+    <?= $this->section('content') ?>
 
-                <li class="nav-item">
-                <a class="nav-link" href="/barang">barang</a>
-                </li>    
+    <div class="container mt-3">
+      <div class="jumbotron">
+        <h1 class="display-4">Selamat Datang di Aplikasi CRUD CI4</h1>
+        <p class="lead">Aplikasi sederhana untuk mengelola data Pelanggan, Barang, dan Transaksi menggunakan CodeIgniter 4.</p>
+        <hr class="my-4">
+        <p>Gunakan navigasi di atas untuk mengakses fitur-fitur aplikasi.</p>
+      </div>
 
-                <li class="nav-item">
-                <a class="nav-link" href="/pelanggan">pelanggan</a>
-                </li>  
-
-                 <li class="nav-item">
-                <a class="nav-link" href="/transaksi">transaksi</a>
-                </li>  
-
-            </ul>
-            
-            </div>
-        </div>
-        </nav>
-        <hr>
-        <h3>Selamat Datang di Aplikasi Penjualan</h3>
-    </div>
+    <?= $this->endSection() ?>
     
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+    </body>
 </html>
